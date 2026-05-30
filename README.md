@@ -1,9 +1,6 @@
 # CartPole Balancing: Tabular Q-Learning vs Deep Q-Network
 
-**Course:** ESI 6684 — Decision Making with Deep Reinforcement Learning  
-**University:** University of South Florida  
-**Team:** Rohan Adithya G · Harshavamsi J · Thanishk P (Group 8)
-
+Rohan Adithya G
 ---
 
 ## Overview
